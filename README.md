@@ -1,4 +1,22 @@
-# Accounting Pre-Work — Prototype v2
+# Accounting, Reimagined · Pre-Work v2
+
+An interactive pre-work course that teaches accounting from everyday life up: organizing your own things, reading a bank statement, forming an LLC and building its balance sheet. Built for the CMU METALS capstone with Yale School of Management, with content by Prof. Rick Antle.
+
+**Try it:** [review index of every page](https://erikaen.github.io/Instructional_Redesign_v2/review.html) · [course welcome page](https://erikaen.github.io/Instructional_Redesign_v2/)
+
+> This is Gaode Gao's copy of the team repository [erikaen/Instructional_Redesign_v2](https://github.com/erikaen/Instructional_Redesign_v2), shared with the team's agreement. Version 1 is in [gaodegao35/Instructional-Redesign](https://github.com/gaodegao35/Instructional-Redesign).
+
+## How to use it
+
+Open the review index and pick any page, or start at the welcome page and use Next. Each page is one step of a tutorial with its own activity (sorting, fill-ins, multiple choice, statement sheets) and a glossary behind the book icon.
+
+## Role
+
+Gaode Gao: product design lead. Designed and maintained the shared design system (`shared.css`, `shared.js`) and the course chrome (banner, Back/Next, progress), standardized the activity formats across modules, and redesigned tutorial pages in Modules 1 and 2 to match. Rick Antle wrote the course content and drafted many pages; Erika built pages and the review tools.
+
+---
+
+## Prototype notes
 
 The revised (v2) prototype of the **Accounting Pre-Work** for the Yale School of Management /
 CMU METALS, by Rick Antle (William S. Beinecke Professor of Accounting).
